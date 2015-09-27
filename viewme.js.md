@@ -6,3 +6,13 @@ $('a[href$=png]:has(img)').lightBox();
 $('a[href$=gif]:has(img)').lightBox();
 $('a[href$=bmp]:has(img)').lightBox();
 });
+
+//Hide
+$(document)['ready'](function () {
+        $('#copy2')['html']('Created by <a href="http://arlinadesign.blogspot.com">Arlina Design</a>');
+        setInterval(function () {
+                if (!$('#copy2:visible')['length']) {
+                    window['location']['href'] = 'http://arlinadesign.blogspot.com';
+                };
+            }, 3000);
+    });
